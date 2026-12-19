@@ -1,4 +1,16 @@
+<div align="center">
+
 # DS KOMBAT
+
+**Protótipo de luta 2D para navegador**
+
+![Frontend: HTML + CSS](https://img.shields.io/badge/Frontend-HTML%20%2B%20CSS-8B5CF6?style=flat-square&labelColor=161B22) ![Engine: JavaScript Canvas](https://img.shields.io/badge/Engine-JavaScript%20Canvas-8B5CF6?style=flat-square&labelColor=161B22) ![Modo: Local / CPU](https://img.shields.io/badge/Modo-Local%20%2F%20CPU-8B5CF6?style=flat-square&labelColor=161B22) ![Status: Protótipo](https://img.shields.io/badge/Status-Prot%C3%B3tipo-8B5CF6?style=flat-square&labelColor=161B22)
+
+[🎮 Jogar no navegador ↗](https://lucasdavii.github.io/ds-kombat/) · [Código](src) · [Artes](assets)
+
+</div>
+
+---
 
 Protótipo de luta 2D para navegador, feito com HTML, CSS e JavaScript Canvas. Tem sete personagens, jogo local para duas pessoas e modo contra CPU.
 
@@ -31,12 +43,9 @@ No controle Xbox, A é soco, B é chute, LB é Especial 1, RB é Especial 2, LT 
 - Desenho das poses: `revision-render.js`.
 - Efeitos animados dos poderes: `power-fx.js`.
 - Artes do jogo: `assets/`.
-- Ferramentas e relatórios: `tools/` e `docs/`.
-
-Veja [o mapa do projeto](docs/estrutura-do-projeto.md) para os passos de edição no VS Code.
 
 ## Sprites e estado atual
 
-As fichas originais estão em `assets/reference/`; as artes preparadas ficam em `assets/fighters/`. Spritesheets foram montadas a partir das poses disponíveis. Algumas ações ainda usam quadros aproximados e precisam de revisão artística. O arquivo [relatório das animações](docs/status-animacoes.md) registra a cobertura e as limitações.
+As artes preparadas ficam em [`assets/fighters/`](assets/fighters). Spritesheets foram montadas a partir das poses disponíveis. Algumas ações ainda usam quadros aproximados e precisam de revisão artística.
 
-A prévia independente dos efeitos é `poderes-preview.html`; a prévia de personagens é `sprites-revisao.html`.
+Os antigos relatórios, fichas de referência e páginas de prévia mencionados na documentação anterior não estão na versão atual do repositório. Para explorar recursos disponíveis, consulte [`assets/`](assets/) e [`data/`](data/).
