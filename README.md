@@ -4,9 +4,9 @@
 
 **Protótipo de luta 2D para navegador**
 
-![Frontend: HTML + CSS](https://img.shields.io/badge/Frontend-HTML%20%2B%20CSS-8B5CF6?style=flat-square&labelColor=161B22) ![Engine: JavaScript Canvas](https://img.shields.io/badge/Engine-JavaScript%20Canvas-8B5CF6?style=flat-square&labelColor=161B22) ![Modo: Local / CPU](https://img.shields.io/badge/Modo-Local%20%2F%20CPU-8B5CF6?style=flat-square&labelColor=161B22) ![Status: Protótipo](https://img.shields.io/badge/Status-Prot%C3%B3tipo-8B5CF6?style=flat-square&labelColor=161B22)
+![Frontend: HTML + CSS](https://img.shields.io/badge/Frontend-HTML%20%2B%20CSS-1B4675?style=flat-square&labelColor=161B22) ![Engine: JavaScript Canvas](https://img.shields.io/badge/Engine-JavaScript%20Canvas-1B4675?style=flat-square&labelColor=161B22) ![Modo: Local / CPU](https://img.shields.io/badge/Modo-Local%20%2F%20CPU-1B4675?style=flat-square&labelColor=161B22) ![Status: Protótipo](https://img.shields.io/badge/Status-Prot%C3%B3tipo-1B4675?style=flat-square&labelColor=161B22)
 
-[🎮 Jogar no navegador ↗](https://lucasdavii.github.io/ds-kombat/) · [Código](src) · [Artes](assets)
+[Jogar no navegador](https://lucasdavii.github.io/ds-kombat/) · [Código](src) · [Artes](assets)
 
 </div>
 
@@ -43,6 +43,18 @@ No controle Xbox, A é soco, B é chute, LB é Especial 1, RB é Especial 2, LT 
 - Desenho das poses: `revision-render.js`.
 - Efeitos animados dos poderes: `power-fx.js`.
 - Artes do jogo: `assets/`.
+
+## Checklist de validação manual
+
+Roteiro de regressão para executar no navegador após alterar o jogo:
+
+- [ ] Iniciar uma partida local e uma contra a CPU.
+- [ ] Verificar movimento, ataques, bloqueio e especiais de ambos os jogadores.
+- [ ] Pausar e retomar; verificar se o tempo da luta continua corretamente.
+- [ ] Finalizar um round por K.O. e conferir reinício e resultado.
+- [ ] Verificar se as imagens e os sons carregam pelo servidor local.
+
+Checklist proposto; as caixas não representam testes já executados.
 
 ## Sprites e estado atual
 
